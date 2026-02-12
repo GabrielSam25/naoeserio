@@ -543,6 +543,5 @@ if __name__ == '__main__':
     print(f"🔗 Porta configurada: {port}")
     print("=" * 60)
     
-    # Em produção (Render), o Gunicorn costuma assumir, 
-    # mas manter isso aqui permite testes locais.
-    app.run(host='0.0.0.0', port=port, threaded=True, debug=False
+    # O parêntese deve ser fechado aqui embaixo:
+    app.run(host='0.0.0.0', port=port, threaded=True, debug=False)
